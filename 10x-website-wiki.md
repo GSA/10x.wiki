@@ -12,3 +12,12 @@ Our work for the 10x website will –   
 * conform to [18F content guidelines](https://content-guide.18f.gov/index.html)
 * conform to [18F front end guidelines](https://frontend.18f.gov/)
 * be responsive down to 320x568 ppi (smallest screen dimension that represents at least one percent of traffic on U.S. government sites)  and up to whatever size works best for the design.
+
+## Design and brand
+
+* Informative and encouraging, not pushy
+* Be specific and concrete about eligibility, not vague or broad
+* Be like the lunar lander – provide only what is necessary (visual and content) and no more.
+* Trustworthy enough to manage a few million dollars, but not stuffy or bureaucratic
+* Fun and whimsical, but not irresponsible or immature
+
