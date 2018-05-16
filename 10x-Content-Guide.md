@@ -1,7 +1,7 @@
  
 ### Words and phrases we use, and how we use them. 
 
-Welcome to the 10x content style guide! Here, you’ll find guidance on voice and tone, capitalization and punctuation conventions, how to use specific words and phrases, and more.
+Welcome to the 10x Content Guide! Here, you’ll find guidance on voice and tone, capitalization and punctuation conventions, how to use specific words and phrases, and more.
 This style guide is a living document – add to it as often as you need to.
 For guidance on topics not covered by this style guide, please refer to the [18F Content Guide](https://content-guide.18f.gov/) or the [AP Stylebook](https://www.apstylebook.com/). 
 
