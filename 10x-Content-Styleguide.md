@@ -18,7 +18,7 @@ Therefore, the tone is:
 
 The tone you choose for a certain type of content should reflect your user’s emotional state at the time they’re accessing that content. For example, the tone of the submission form should be more concise and direct than the tone of landing-page copy. For more on choosing appropriate tones, please refer to the [18F Content Guide](https://content-guide.18f.gov/voice-and-tone/).
 
-## Capitalization*
+## Capitalization
 Consistent capitalization is key to building trust with your users. How you choose to capitalize also impacts how your users perceive your organization; title-case capitalization is viewed as more formal, while sentence-case capitalization is often viewed as more approachable and welcoming.
  
 **10x uses sentence case for all titles and headlines**
@@ -37,9 +37,9 @@ This section addresses specialized words and phrases used within the 10x website
 
 As you continue to build out your site, add to this list.
 
-**10x.**  Always use a lower case x. 
-**Digital services fund.** Use digital services fund on first reference on every page it’s used on. DSF is fine on the second reference if the the reader can reasonably know what you’re referring to. 
-**Idea.**– This what is sent or pitched to 10x to be considered. Use “idea” as what’s being submitted. 
-**Pitch.**– As in “you’ve pitched an idea” Do not say, “develop your pitch,” etc. 
-**Stage.** There are multiple stages of the 10x process, not phases. 
+* **10x.**  Always use a lower case x. 
+* **Digital services fund.** Use digital services fund on first reference on every page it’s used on. DSF is fine on the second reference if the the reader can reasonably know what you’re referring to. 
+* **Idea.**– This what is sent or pitched to 10x to be considered. Use “idea” as what’s being submitted. 
+* **Pitch.**– As in “you’ve pitched an idea” Do not say, “develop your pitch,” etc. 
+* **Stage.** There are multiple stages of the 10x process, not phases. 
 
