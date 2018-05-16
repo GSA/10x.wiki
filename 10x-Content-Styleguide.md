@@ -1,5 +1,4 @@
-# 10x Content StyleGuide 
-
+ 
 ### Words and phrases we use, and how we use them. 
 
 Welcome to the 10x content style guide! Here, you’ll find guidance on voice and tone, capitalization and punctuation conventions, how to use specific words and phrases, and more.
