@@ -37,8 +37,8 @@ This section addresses specialized words and phrases used within the 10x website
 As you continue to build out your site, add to this list.
 
 * **10x.**  Always use a lower case x. 
-* **Digital services fund.** Use digital services fund on first reference on every page it’s used on. DSF is fine on the second reference if the the reader can reasonably know what you’re referring to. 
+* **Digital Services Fund.** Use Digital Services Fund on first reference on every page it’s used on. DSF is fine on the second reference if the the reader can reasonably know what you’re referring to. 
 * **Idea.**– This what is sent or pitched to 10x to be considered. Use “idea” as what’s being submitted. 
 * **Pitch.**– As in “you’ve pitched an idea” Do not say, “develop your pitch,” etc. 
-* **Stage.** There are multiple stages of the 10x process, not phases. 
+* **Phases.** There are multiple phases of the 10x process, not stages. 
 
